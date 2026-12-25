@@ -2,7 +2,9 @@
 
 Aplikasi desktop ringan untuk Windows guna menjalankan **JupyterLab** di server remote melalui **SSH Tunnel** secara otomatis, tanpa perlu mengetik perintah di terminal.
 
-![Tampilan JLab Tunnel](image.png)
+<p align="center">
+  <img src="image.png" alt="Tampilan JLab Tunnel" width="65%" />
+</p>
 
 ## Fitur Utama
 
